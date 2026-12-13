@@ -1,0 +1,9 @@
+# Build-Ordner (wird von tools/deploy_cloudflare.sh erzeugt)
+dist/
+# Interne Unterlagen – nie veröffentlichen
+unterlagen/
+# Alte Versionen
+index-v*.html
+.DS_Store
+.wrangler/
+node_modules/

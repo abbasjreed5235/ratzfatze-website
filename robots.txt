@@ -1,0 +1,23 @@
+# RatzFatz Entrümpelung – Suchmaschinen und KI-Assistenten sind willkommen
+User-agent: *
+Allow: /
+
+# KI-Crawler ausdrücklich erlaubt (ChatGPT, Claude, Perplexity, Google Gemini u. a.)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://ratzfatze.de/sitemap.xml

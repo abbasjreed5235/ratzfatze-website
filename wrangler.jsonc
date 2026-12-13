@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "ratzfatze",
+  "compatibility_date": "2026-11-27",
+  // Nur der saubere Build-Ordner wird veröffentlicht (wird von tools/deploy_cloudflare.sh erzeugt).
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "ratzfatze.de", "custom_domain": true },
+    { "pattern": "www.ratzfatze.de", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,17 @@
+@font-face{font-family:"Syne";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/syne-latin-800-normal.woff2?v=2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-400-normal.woff2?v=2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2?v=2) format("woff2")}
+:root{--bg:#0A0B0A;--fg:#EEECE6;--mute:rgba(238,236,230,.72);--line:rgba(238,236,230,.14);--lime:#D7FF3F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 18px/1.7 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--lime)}
+.lg-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px clamp(16px,4vw,56px);border-bottom:1px solid var(--line)}
+.lg-head img{display:block;height:44px;width:auto}
+.lg-back{color:var(--fg);text-decoration:none;font-weight:600;font-size:.95rem}
+.lg{max-width:760px;margin:0 auto;padding:clamp(40px,7vw,90px) clamp(16px,4vw,32px)}
+.lg h1{font:800 clamp(2.4rem,7vw,4rem)/1 "Syne",system-ui,sans-serif;letter-spacing:-.04em;margin-bottom:36px}
+.lg h2{font-weight:600;font-size:1.2rem;margin:34px 0 8px}
+.lg p{color:var(--mute)}
+.lg-note{border:1px dashed var(--lime);border-radius:12px;padding:14px 18px;margin-bottom:36px;font-size:.92rem}
+.lg-date{margin-top:40px;font-size:.9rem}
+.lg-foot{padding:30px clamp(16px,4vw,56px);border-top:1px solid var(--line);font-size:.95rem;color:var(--mute)}
