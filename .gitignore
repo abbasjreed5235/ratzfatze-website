@@ -7,3 +7,5 @@ index-v*.html
 .DS_Store
 .wrangler/
 node_modules/
+.claude/
+tools/hetzner/zugang.env

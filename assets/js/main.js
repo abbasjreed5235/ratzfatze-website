@@ -121,13 +121,6 @@ initCommon();
 
 /* ================= common ================= */
 function initCommon(){
-  if(!isTouch&&!reduce){
-    const c=$('.cursor'),d=$('.cursor-dot'),lab=$('span',c);let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
-    addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;d.style.transform=`translate(${mx}px,${my}px)`;});
-    (function loop(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;c.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop);})();
-    $$('a,button,label.chip,input[type=range]').forEach(el=>{el.addEventListener('mouseenter',()=>c.classList.add('hover'));el.addEventListener('mouseleave',()=>c.classList.remove('hover'));});
-    $$('[data-cursor]').forEach(el=>{el.addEventListener('mouseenter',()=>{lab.textContent=el.dataset.cursor;c.classList.add('label');});el.addEventListener('mouseleave',()=>c.classList.remove('label'));});
-  }
   $$('.tile').forEach(t=>t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px');}));
   $$('.qa').forEach(q=>{const b=$('button',q),a=$('.ans',q);if(q.classList.contains('open'))a.style.height='auto';
     b.addEventListener('click',()=>{const open=q.classList.toggle('open');b.setAttribute('aria-expanded',open);

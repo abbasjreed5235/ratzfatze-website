@@ -81,14 +81,6 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .btn-line::before{background:var(--fg)}
 .btn-line:hover{color:var(--ink)}
 
-.cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:200;border-radius:50%}
-.cursor{width:44px;height:44px;margin:-22px 0 0 -22px;border:1px solid rgba(238,236,230,.5);display:grid;place-items:center;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s,border-color .35s}
-.cursor span{font:600 .72rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--lime-ink);opacity:0;transition:opacity .2s}
-.cursor.hover{width:74px;height:74px;margin:-37px 0 0 -37px;background:rgba(215,255,63,.12);border-color:var(--lime)}
-.cursor.label{width:96px;height:96px;margin:-48px 0 0 -48px;background:var(--lime);border-color:var(--lime)}
-.cursor.label span{opacity:1}
-.cursor-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--lime)}
-@media (hover:none),(max-width:900px){.cursor,.cursor-dot{display:none}}
 
 .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:120;background:var(--lime);transform-origin:left;transform:scaleX(0)}
 
@@ -460,7 +452,6 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
 
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"></div>
-<div class="cursor" aria-hidden="true"><span></span></div><div class="cursor-dot" aria-hidden="true"></div>
 
 <!-- NAV -->
 <header class="nav" id="nav">
@@ -469,7 +460,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
       <img class="brand-logo" src="assets/ratzfatz-logo-360.webp?v=2" alt="RatzFatz Entrümpelung Stuttgart" width="360" height="102">
     </a>
     <div class="nav-r">
-      <a href="tel:+4915751185235" class="nav-phone magnetic" data-cursor="Anrufen" aria-label="Anrufen: 01575 1185235"><i class="dot" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.910a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="t">01575 1185235</span></a>
+      <a href="tel:+4915751185235" class="nav-phone magnetic" aria-label="Anrufen: 01575 1185235"><i class="dot" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.910a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="t">01575 1185235</span></a>
       <button class="menu-btn magnetic" id="menuBtn" type="button" aria-label="Menü öffnen" aria-expanded="false"><i></i><i></i></button>
     </div>
   </div>
@@ -494,7 +485,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
     <div class="hero-row">
       <p class="h-in hero-fade">Wir sind Ihr Team für Entrümpelung, Haushaltsauflösung und Wohnungsräumung in Stuttgart und Region. Schnell, diskret und mit Respekt vor dem, was zurückbleibt.</p>
       <div class="hero-ctas h-in hero-fade">
-        <a href="tel:+4915751185235" class="btn btn-lime magnetic" data-cursor="Anrufen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.180 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Jetzt anrufen</a>
+        <a href="tel:+4915751185235" class="btn btn-lime magnetic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.180 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Jetzt anrufen</a>
         <a href="#preise" class="btn btn-line magnetic" data-scroll>Preis berechnen</a>
       </div>
     </div>
@@ -572,7 +563,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
       <article class="card cta-card rv">
         <h3>Ihr Raum ist nicht dabei?</h3>
         <p>Rufen Sie an. Wir finden eine Lösung, auch für ungewöhnliche Fälle.</p>
-        <a href="tel:+4915751185235" class="btn magnetic" data-cursor="Anrufen">01575 1185235</a>
+        <a href="tel:+4915751185235" class="btn magnetic">01575 1185235</a>
       </article>
     </div>
   </div>
@@ -639,7 +630,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
       </ol>
       <p class="scan-note">Symbolbilder</p>
     </div>
-    <div class="scan-frame" data-cursor="Scrollen">
+    <div class="scan-frame">
       <img loading="lazy" class="scan-before" src="assets/img/1556866149-a42ffe6478ea-1600.webp?v=2" width="1600" height="2400" decoding="async" srcset="assets/img/1556866149-a42ffe6478ea-900.webp?v=2 900w, assets/img/1556866149-a42ffe6478ea-1600.webp?v=2 1600w" sizes="100vw" alt="Vollgestelltes Zimmer vor der Entrümpelung">
       <img loading="lazy" class="scan-after" src="assets/img/1722650272764-08d92d193a9c-1600.webp?v=2" width="1600" height="1067" decoding="async" srcset="assets/img/1722650272764-08d92d193a9c-900.webp?v=2 900w, assets/img/1722650272764-08d92d193a9c-1600.webp?v=2 1600w" sizes="100vw" alt="Leerer, besenreiner Raum nach der Entrümpelung">
       <div class="scan-line" id="scanLine"></div>
@@ -707,7 +698,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
       <span class="eyebrow">Häufige Fragen</span>
       <h2 class="split">Fragen zur Entrümpelung.</h2>
       <p>Ihre Frage ist nicht dabei? Rufen Sie einfach an. Wir beraten Sie gern, auch wenn noch nichts entschieden ist.</p>
-      <a href="tel:+4915751185235" class="btn btn-lime magnetic" data-cursor="Anrufen">01575 1185235</a>
+      <a href="tel:+4915751185235" class="btn btn-lime magnetic">01575 1185235</a>
     </div>
     <div class="faq-list">
       <div class="qa open"><button type="button" aria-expanded="true">Was kostet eine Entrümpelung in Stuttgart?<span class="pm" aria-hidden="true"></span></button><div class="ans"><p>Das hängt von Fläche, Füllgrad, Stockwerk und Zugänglichkeit ab. Nach der kostenlosen Besichtigung erhalten Sie einen verbindlichen Festpreis, an dem sich nichts mehr ändert. Einen ersten Richtwert liefert unser Preis-Rechner.</p></div></div>
@@ -725,7 +716,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
   <div class="contact-big" id="contactBig" aria-hidden="true">Raum <em class="s">frei?</em></div>
   <div class="wrap contact-grid">
     <div>
-      <a href="tel:+4915751185235" class="call-orb magnetic" data-cursor="Anrufen">
+      <a href="tel:+4915751185235" class="call-orb magnetic">
         <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50 50 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#c" textLength="268" lengthAdjust="spacing">Kostenlos · Unverbindlich · Festpreis · Besenrein ·</textPath></text></svg>
         <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Jetzt<br>anrufen</span>
       </a>
@@ -781,7 +772,7 @@ body:has(#nl-badge-frame) .mbar{bottom:62px}
 var UMAMI={src:'https://cloud.umami.is/script.js',id:'deba1a58-88e4-4787-9b4c-a8a360c0c1a8'}; /* id = Website-ID aus Umami Cloud */
 if(UMAMI.src&&UMAMI.id){var u=document.createElement('script');u.defer=true;u.src=UMAMI.src;u.setAttribute('data-website-id',UMAMI.id);u.setAttribute('data-do-not-track','true');document.head.appendChild(u);}
 /* Animations load after the first paint, so text and buttons appear immediately */
-(function(){var l=['assets/js/gsap.min.js?v=2','assets/js/ScrollTrigger.min.js?v=2','assets/js/lenis.min.js?v=2','assets/js/main.js?v=4'];
+(function(){var l=['assets/js/gsap.min.js?v=2','assets/js/ScrollTrigger.min.js?v=2','assets/js/lenis.min.js?v=2','assets/js/main.js?v=5'];
 function n(i){if(i>=l.length)return;var s=document.createElement('script');s.src=l[i];s.onload=s.onerror=function(){n(i+1)};document.body.appendChild(s)}
 function go(){(window.requestIdleCallback||setTimeout)(function(){n(0)},{timeout:300})}
 if(document.readyState==='complete')go();else addEventListener('load',go)})();

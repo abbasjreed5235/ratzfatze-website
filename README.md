@@ -1,6 +1,6 @@
 # RatzFatz Entrümpelung – Website
 
-Live: https://ratzfatze.de (Cloudflare Workers, statische Dateien)
+Live: https://ratzfatze.de (Hetzner Webhosting, statische Dateien; DNS bei Cloudflare)
 
 ## Aufbau
 - `index.html` – Startseite, `impressum.html`, `datenschutz.html`
@@ -10,7 +10,6 @@ Live: https://ratzfatze.de (Cloudflare Workers, statische Dateien)
 
 ## Veröffentlichen
 ```bash
-./tools/deploy_cloudflare.sh        # mit Google-Sperre (noindex)
-./tools/deploy_cloudflare.sh live   # für Google freigegeben
+./tools/deploy_hetzner.sh
 ```
 Es wird nur der frisch gebaute Ordner `dist/` hochgeladen.
